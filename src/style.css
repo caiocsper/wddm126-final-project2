@@ -1,0 +1,35 @@
+* {
+  box-shadow: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  background-color: rgb(115, 97, 128);
+  color: #ffffff;
+  > * {
+    margin: 2em;
+  }
+}
+
+a {
+  color: rgb(255, 255, 255);
+  text-decoration: none;
+  background-color: rgb(83, 70, 93);
+  padding: 1em 2em;
+  display: inline-block;
+}
+
+a:hover {
+  color: rgb(83, 70, 93);
+  background-color: white;
+  font-weight: bold;
+}
+
+li {
+  list-style: none;
+}
